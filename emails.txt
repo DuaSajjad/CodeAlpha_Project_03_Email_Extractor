@@ -1,0 +1,11 @@
+========================================
+EMAIL EXTRACTION REPORT
+========================================
+
+admin@company.org
+developer@github.com
+john123@yahoo.com
+python@gmail.com
+support@codealpha.tech
+
+Total Emails : 5
